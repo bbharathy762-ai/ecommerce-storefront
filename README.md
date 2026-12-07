@@ -1,16 +1,83 @@
-# React + Vite
+# 🛍️ ShopEase – E-Commerce Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive e-commerce storefront built using React and the Fake Store API.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Display products with images, prices and ratings
+- Search products by title
+- Filter products by category
+- Sort products by price
+- View individual product details
+- Add products to cart
+- Increase and decrease product quantities
+- Remove products from cart
+- View cart subtotal and total
+- Cart item count in navigation bar
+- Save cart data using localStorage
+- Responsive design
+- Loading and error states
+- Custom 404 page
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript
+- React Router DOM
+- Context API
+- CSS
+- Fake Store API
+- Browser localStorage
 
-## Expanding the ESLint configuration
+## 🚀 Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/bbharathy762-ai/ecommerce-storefront.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd ecommerce-storefront
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## 🌐 API
+
+Product data is fetched from:
+
+https://fakestoreapi.com/
+
+## 📸 Screenshots
+
+Screenshots of the application will be added here.
+
+## 🔗 Live Demo
+
+Live deployment link will be added here.
+
+## 🤖 AI Usage
+
+AI assistance was used for learning, debugging, understanding React concepts, and improving the project structure and documentation.
+
+## 👩‍💻 Author
+
+**Bharathy**
+
+GitHub: https://github.com/bbharathy762-ai
