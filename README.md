@@ -66,9 +66,13 @@ https://fakestoreapi.com/
 
 ## 📸 Screenshots
 
-### ShopEase Home Page
+### 🏠 ShopEase Home Page
 
-![ShopEase Home Page](https://github.com/bbharathy762-ai/ecommerce-storefront/blob/main/Screenshot%202026-12-07%20143358.png)
+![ShopEase Home Page](./public/screenshots/home.png)
+
+### 🛍️ ShopEase Products Page
+
+![ShopEase Products Page](./public/screenshots/products.png)
 
 ## 🔗 Live Demo
 
