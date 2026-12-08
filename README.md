@@ -57,6 +57,9 @@ A responsive e-commerce storefront built using React and the Fake Store API.
    ```
 
 5. Open the local URL shown in your terminal.
+   
+## 🔗 Live Demo
+https://ecommerce-storefront-pearl.vercel.app
 
 ## 🌐 API
 
@@ -74,9 +77,6 @@ https://fakestoreapi.com/
 
 ![ShopEase Products Page](./public/screenshots/products.png)
 
-## 🔗 Live Demo
-
-Live deployment link will be added here.
 
 ## 🤖 AI Usage
 
